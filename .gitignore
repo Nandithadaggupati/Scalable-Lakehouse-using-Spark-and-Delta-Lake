@@ -1,0 +1,12 @@
+# PySpark and Python Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local Data Lake (Delta Tables and Raw Data)
+data/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
